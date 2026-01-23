@@ -5,4 +5,6 @@ ollama
 ## 概要
 ---
 ## 環境  
- -Python
+ -Python  
+
+## 使い方
